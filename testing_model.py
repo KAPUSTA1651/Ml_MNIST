@@ -7,7 +7,7 @@ x_test = x_test / 255.0
 
 model = tf.keras.models.load_model("mnist_model.keras")
 
-prediction = model.predict(x_test[:1])
+prediction = model.predict(x_test[:1]) # Предзказываем последний элимент из тестовой выборки
 
 print("Вероятности:", prediction[0])
 print("Модель думает, что это:", prediction[0].argmax())
